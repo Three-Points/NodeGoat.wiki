@@ -35,7 +35,7 @@ Then, enter any input the kill of process `process.kill(process.pid)`.
 
 Finally, the system doesn't works.
 
-![DoS_result](https://github.com/Three-Points/zentrity/blob/development/project/assets/DoS_end.png)
+![DoS_result](https://github.com/Three-Points/zentrity/blob/development/project/assets/DoS_result.png)
 
 **Way to prevent**
 
